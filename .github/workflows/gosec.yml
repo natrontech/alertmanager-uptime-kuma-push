@@ -25,6 +25,6 @@ jobs:
       - name: Run Gosec Security Scanner
         env:
           GOTOOLCHAIN: "go1.27.3"
-        uses: securego/gosec@4504603eddc5a91a7b7713932d6d1d3792126103 # v2.30.0 (action image fix, see CLAUDE.md)
+        uses: securego/gosec@f9d10b5c8edb2590a10683c8d1e72520491621aa # v2.30.0 (action image fix, see CLAUDE.md)
         with:
           args: ./...
